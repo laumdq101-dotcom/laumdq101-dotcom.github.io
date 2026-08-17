@@ -1,0 +1,72 @@
+body {
+    margin: 0%;
+    background-color: #efefef;
+    font-family: 'roboto''serif'
+    background-color: whitesmoke;
+
+}
+
+h1,h2,h3,h4,h5,h6 {
+
+   text-align: center;
+}
+
+h1 {
+    color: black;
+    text-align: center;
+    font-size: 4rem;
+}
+
+h2 {
+    color: olive;
+}
+
+.q {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/*esto es un subtitulo de tag class*/
+
+a, img {
+    display: block;
+}
+
+img{
+    width: 25rem;
+    margin: auto;
+}
+
+header {
+    background-color: #363636;
+    color: white;
+    padding: 3rem 3rem
+}
+
+.hola {
+    width: 400px;
+    margin: 0 auto;
+}
+
+selection article {
+    transition: box-shadow 0.3s ease;
+    background-color: black;
+    margin: 1rem 0;
+    border-radius: 0.5rem ;
+    padding: 0.25rem 0;
+    cursor: pointer;
+}
+
+section article:hover{
+    box-shadow:0 0.1rem 0.4rem rgb(12,34,23)
+}
+
+footer{
+    background-color: #363636;
+    padding: 3rem;
+    color: #fff;
+}
+ 
+footer section{
+    float: right;
+}
